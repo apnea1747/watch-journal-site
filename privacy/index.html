@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Watch Journal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg-base:        #0e0f11;
+    --bg-surface:     #16181c;
+    --bg-elevated:    #1e2026;
+    --accent-gold:    #c9a84c;
+    --accent-blue:    #5b6ef5;
+    --text-primary:   #f0efe8;
+    --text-secondary: #9b9a94;
+    --text-muted:     #7a7975;
+    --text-tertiary:  #4e4e4a;
+    --border-subtle:  rgba(240,239,232,0.06);
+    --border-default: rgba(240,239,232,0.13);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg-base);
+    color: var(--text-primary);
+    line-height: 1.7;
+    font-size: 15px;
+    min-height: 100vh;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 72px 24px 96px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(32px, 6vw, 48px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--accent-gold);
+  }
+
+  .meta {
+    font-size: 12px;
+    color: var(--text-tertiary);
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .summary-card {
+    background: linear-gradient(135deg, rgba(91,110,245,0.1), rgba(91,110,245,0.04));
+    border: 1px solid rgba(91,110,245,0.25);
+    border-radius: 16px;
+    padding: 22px 24px;
+    margin-bottom: 48px;
+  }
+
+  .summary-card .card-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent-blue);
+    margin-bottom: 10px;
+  }
+
+  .summary-card p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  .summary-card strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  .section {
+    margin-bottom: 44px;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  h2 .num {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--text-tertiary);
+    flex-shrink: 0;
+    padding-top: 2px;
+  }
+
+  p {
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  .item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 0;
+  }
+
+  .item-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+
+  .item-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-gold);
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  .item-dot.blue { background: var(--accent-blue); }
+
+  .item-row span {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .item-row span strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--border-subtle);
+    margin: 44px 0;
+  }
+
+  .contact-block {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 14px;
+    padding: 22px 24px;
+  }
+
+  .contact-block .contact-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin-bottom: 8px;
+  }
+
+  .contact-block p { margin-bottom: 6px; }
+
+  a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  a:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-subtle);
+    text-align: center;
+  }
+
+  footer .wordmark {
+    font-family: 'DM Serif Display', serif;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--text-tertiary);
+  }
+
+  footer .sub {
+    font-size: 11px;
+    color: var(--text-tertiary);
+    margin-top: 4px;
+    opacity: 0.6;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Watch Journal · Legal</div>
+  <h1>Privacy<br><em>Policy</em></h1>
+  <div class="meta">Effective date: April 21, 2025 &nbsp;·&nbsp; Last updated: April 21, 2026</div>
+
+  <div class="summary-card">
+    <div class="card-label">The short version</div>
+    <p><strong>Your watch collection data never leaves your device.</strong> Everything you enter — your watches, wear logs, moments, notes, and photos — is stored exclusively on your device. The app uses Firebase Analytics to collect anonymous usage data to help improve the experience. No personally identifiable information is collected or sold.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">01</span> About This App</h2>
+    <p>Watch Journal is a personal app for logging daily watch wear, tracking your collection, and capturing memories associated with your watches. It is designed as a fully local, offline-first application with no account system and no server backend.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">02</span> Data We Collect</h2>
+    <p>There are two distinct categories of data in Watch Journal:</p>
+    <div class="item-list">
+      <div class="item-row">
+        <div class="item-dot"></div>
+        <span><strong>Your personal content</strong> — watch details, wear logs, journal entries, occasion tags, notes, and photos. This is stored exclusively in the app's private local storage on your device and is never transmitted anywhere.</span>
+      </div>
+      <div class="item-row">
+        <div class="item-dot blue"></div>
+        <span><strong>Anonymous usage analytics</strong> — collected automatically by Firebase Analytics (Google). This includes app events, session duration, screen views, device model, OS version, and approximate location derived from IP address. This data is anonymous and not linked to your identity.</span>
+      </div>
+    </div>
+    <p>We do not collect your name, email address, or any other personally identifiable information. We do not sell data to any party.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">03</span> Device Permissions</h2>
+    <p>Watch Journal may request the following permissions solely to enable core app functionality. No data accessed through these permissions is ever transmitted off your device.</p>
+    <div class="item-list">
+      <div class="item-row">
+        <div class="item-dot"></div>
+        <span><strong>Photos / Media Storage</strong> — To let you add photos of your watches. Images are saved to the app's private local storage and are never uploaded anywhere.</span>
+      </div>
+      <div class="item-row">
+        <div class="item-dot"></div>
+        <span><strong>Storage / Files</strong> — To allow you to export backups of your data to your device and restore from them. This is entirely under your control.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">04</span> Backups &amp; Data Export</h2>
+    <p>Watch Journal includes an optional local backup feature. When you create a backup, a file is saved to a location you choose on your device. This file is not sent to us. You are solely responsible for any backup file you choose to share or store elsewhere.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">05</span> Third-Party Services</h2>
+    <p>Watch Journal uses <strong style="color: var(--text-primary);">Firebase Analytics</strong>, a service provided by Google LLC. Firebase Analytics automatically collects anonymous data about how you use the app — including events, screen views, session duration, device model, OS version, and approximate country derived from your IP address. This information is used solely to understand usage patterns and improve the app.</p>
+    <p>Firebase Analytics does not receive any of your personal watch data, journal entries, or photos. For more information on how Google handles this data, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>.</p>
+    <p>Watch Journal does not use any advertising SDKs, third-party crash reporting tools, or any other data-sharing integrations beyond Firebase Analytics.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">06</span> Children's Privacy</h2>
+    <p>Watch Journal is not directed at children under the age of 13. We do not knowingly collect personally identifiable information from children. The anonymous analytics data collected by Firebase Analytics does not constitute personal information and applies equally regardless of age.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">07</span> Your Data, Your Control</h2>
+    <p>Your personal content — watches, logs, moments, and photos — is stored only on your device. You can delete individual entries within the app at any time, or uninstall the app to remove all locally stored data.</p>
+    <p>For the anonymous analytics data collected by Firebase, you can opt out at the device level via <strong style="color: var(--text-primary);">Settings → Google → Ads → Opt out of Ads Personalization</strong> on your Android device. There is no account to delete and no server-side personal data held by us to request removal of.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">08</span> Changes to This Policy</h2>
+    <p>If this privacy policy changes in the future — for example, if a new feature requires describing different data practices — the updated policy will be posted at this URL with a revised effective date. Continued use of the app after any changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="contact-block">
+    <div class="contact-label">Contact</div>
+    <p>Questions about this privacy policy? Reach out at any time.</p>
+    <p><a href="mailto:apnea1747@gmail.com">apnea1747@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <div class="wordmark">Watch Journal</div>
+    <div class="sub">Your collection stays on your device.</div>
+  </footer>
+
+</div>
+</body>
+</html>
